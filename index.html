@@ -10,15 +10,15 @@
 html,body{height:100%;background:var(--mar);overflow:hidden}
 #palco{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--k,1));
 overflow:hidden;color:var(--tinta);font-family:var(--txt);background:var(--mar);cursor:default;user-select:none}
-/* fundo: o relevo inclinado com a carta (quadro do base-2-relevo do EBGeo), em cinza multiplicado pelo azul-marinho
-   e sob um véu liso do mesmo azul, em deriva lenta. O cinza é escurecido e contrastado para chegar à média e ao
-   desvio da ortoimagem antiga (0,37 e 0,10); o véu .6 é o nível 1 que o chefe escolheu em 2026-12-05 */
-#fundo{position:absolute;inset:0}
-#fundo .img{position:absolute;inset:-60px;background:url(midia/fundo-terreno.jpg) center/cover;filter:grayscale(1) brightness(.55) contrast(1.6);
-opacity:1;animation:deriva 90s ease-in-out infinite alternate}
+/* fundo: curvas de nível reais da Serra dos Órgãos (Copernicus GLO-30, curvas_fundo.py), em ciano sutil sobre o
+   gradiente azul-marinho, em deriva lenta (o chefe trocou o relevo inclinado pelas curvas em 2026-12-05). Some no
+   slide 1, que tem o vídeo, e nos que já traçam as curvas do Jacuí (marca e aberturas dos verbos): .sem-curvas */
+#fundo{position:absolute;inset:0;background:linear-gradient(120deg,#123a5e,#174a77 50%,#0f3050)}
+#fundo .img{position:absolute;inset:-60px;background:url(midia/fundo-curvas.svg) center/cover;
+opacity:1;transition:opacity .8s;animation:deriva 90s ease-in-out infinite alternate}
+#palco.sem-curvas #fundo .img{opacity:0}
 @keyframes deriva{to{transform:translate(-40px,-24px) scale(1.06)}}
-#fundo .tinge{position:absolute;inset:0;background:linear-gradient(120deg,#1e4d79,#3072ad 50%,#1b4368);mix-blend-mode:multiply}
-#fundo::after{content:"";position:absolute;inset:0;background:rgba(10,26,42,.6)}
+#fundo::after{content:"";position:absolute;inset:0;background:rgba(10,26,42,.25)}
 /* halo escuro atrás do texto pequeno cinza, para o relevo do fundo não passar por dentro das letras */
 .nota,.rodape-fonte,.cit-bloco .fonte,.lado .man,.dado p,.camada small,.elo span,.cita p.tr,.cita span,.cartao span,
 .mp-carta figcaption,.pl span,.apoio-c .fo,.sin span,.verbos-f .ponto{text-shadow:0 0 2px #081a2c,0 0 8px rgba(8,26,44,.95),
@@ -342,7 +342,7 @@ font-size:19px;color:rgba(214,226,234,.66);background:linear-gradient(transparen
 </style></head>
 <body>
 <div id="palco">
-  <div id="fundo"><div class="img"></div><div class="tinge"></div><div class="vinheta"></div></div>
+  <div id="fundo"><div class="img"></div><div class="vinheta"></div></div>
   <div id="marcas"><img src="midia/marca-dct-ciano.png" alt="DCT"><img src="midia/marca-dsg.svg" alt="DSG"></div>
 <section class="slide t-citacao" data-i="1" data-parte="Abertura" data-titulo="Uma realidade só" data-anim="9.0"><video class="fundo-video" data-src="base-1-pais-rua.mp4" data-rate=".6" muted playsinline></video><div class="cit-veu"></div><div class="cit-bloco"><p class="a l1" style="--d:0.6s">Existe apenas uma realidade,</p><p class="a l1 b" style="--d:1.8s">um campo físico,</p><p class="a l3" style="--d:3.2s">o qual será convertido em <em style="--j:0">dados</em>, <em style="--j:1">informações</em> e <em style="--j:2">conhecimento</em> pelos sistemas de C² que compõem o campo da informação.</p><p class="a fonte" style="--d:4.6s">EB70-MC-10.205 Comando e Controle, 2.5.13.4.3 b)</p></div><p class="a ponte" style="--d:6.3s">Nesse campo está o <b>terreno</b>. <span class="a pp" style="--d:7.6s">Convertê-lo em dado é <b>geoinformação</b>.</span></p></section>
 <section class="slide t-doutrina" data-i="2" data-parte="Abertura" data-titulo="Geoinformação é poder de combate" data-anim="6.5"><div class="lado-foto"><img class="" src="midia/f021.jpg" alt="" style="object-position:50% 50%"><figcaption>1º CGEO · Exercício Arandu 2026, Curitiba</figcaption></div><div class="cab"><div class="a rot" style="--d:0.05s">A doutrina</div><h2 class="a " style="--d:0.15s">Geoinformação é poder de combate.</h2></div><div class="cadeia"><div class="elo" style="--d:0.7s"><h3>Informações são elemento do poder de combate</h3><p>“São eles: Liderança, Informações e as Funções de Combate”</p><span>EB20-MF-10.102, 5.5.1</span></div><div class="elo" style="--d:1.7s"><h3>Elas determinam a consciência situacional</h3><p>“As informações disponíveis [...] determinam a amplitude e a exatidão da consciência situacional”</p><span>EB20-MF-10.102, 5.5.3.2</span></div><div class="elo" style="--d:2.7s"><h3>Que permite decidir antes do oponente</h3><p>“se antecipar aos oponentes e decidir pelo emprego de meios na medida certa, no momento e local decisivos”</p><span>EB20-MF-10.102, 2.6.9.2</span></div><div class="elo fim" style="--d:3.7s"><h3>A doutrina nomeia a geoinformação</h3><p>“sistemas que alteram significativamente as capacidades militares [...] a Geoinformação”</p><span>EB20-MF-10.102, 2.4.1.6.3</span></div></div><p class="a faixa-f" style="--d:5.0s">A geoinformação é <b>transversal</b> a todas as funções de combate.</p></section>
@@ -400,6 +400,7 @@ function ir(i){
  const tr=s.querySelector('.tracado');if(tr)tracar(tr);
  s.querySelectorAll('.conta').forEach(el=>{const a=el.closest('.a');const d=a?parseFloat(a.style.getPropertyValue('--d'))||0:0;contar(el,d*1000+300)});
  palco.classList.toggle('sem-marcas',s.classList.contains('t-fecho')||s.classList.contains('t-marca'));
+ palco.classList.toggle('sem-curvas',s.classList.contains('t-citacao')||!!s.querySelector('.tracado'));
  document.getElementById('num').textContent=(i+1)+' / '+slides.length;
  document.getElementById('parte').textContent=s.dataset.parte;
  document.getElementById('titulo').textContent=s.dataset.titulo;
