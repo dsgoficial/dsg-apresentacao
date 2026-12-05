@@ -10,12 +10,19 @@
 html,body{height:100%;background:var(--mar);overflow:hidden}
 #palco{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--k,1));
 overflow:hidden;color:var(--tinta);font-family:var(--txt);background:var(--mar);cursor:default;user-select:none}
-/* fundo: ortoimagem tingida de azul-marinho, em deriva lenta */
+/* fundo: o relevo inclinado com a carta (quadro do base-2-relevo do EBGeo), em cinza multiplicado pelo azul-marinho
+   e sob um véu liso do mesmo azul, em deriva lenta. O cinza é escurecido e contrastado para chegar à média e ao
+   desvio da ortoimagem antiga (0,37 e 0,10); o véu .6 é o nível 1 que o chefe escolheu em 2026-12-05 */
 #fundo{position:absolute;inset:0}
-#fundo .img{position:absolute;inset:-60px;background:url(midia/fundo-orto.jpg) center/cover;filter:grayscale(1) contrast(1.15) brightness(.85);
-opacity:.5;animation:deriva 90s ease-in-out infinite alternate}
+#fundo .img{position:absolute;inset:-60px;background:url(midia/fundo-terreno.jpg) center/cover;filter:grayscale(1) brightness(.55) contrast(1.6);
+opacity:1;animation:deriva 90s ease-in-out infinite alternate}
 @keyframes deriva{to{transform:translate(-40px,-24px) scale(1.06)}}
-#fundo .tinge{position:absolute;inset:0;background:linear-gradient(120deg,rgba(9,28,48,.93),rgba(12,40,62,.82) 50%,rgba(8,22,38,.95))}
+#fundo .tinge{position:absolute;inset:0;background:linear-gradient(120deg,#1e4d79,#3072ad 50%,#1b4368);mix-blend-mode:multiply}
+#fundo::after{content:"";position:absolute;inset:0;background:rgba(10,26,42,.6)}
+/* halo escuro atrás do texto pequeno cinza, para o relevo do fundo não passar por dentro das letras */
+.nota,.rodape-fonte,.cit-bloco .fonte,.lado .man,.dado p,.camada small,.elo span,.cita p.tr,.cita span,.cartao span,
+.mp-carta figcaption,.pl span,.apoio-c .fo,.sin span,.verbos-f .ponto{text-shadow:0 0 2px #081a2c,0 0 8px rgba(8,26,44,.95),
+0 0 18px rgba(8,26,44,.85),0 0 36px rgba(8,26,44,.6)}
 #fundo .vinheta{position:absolute;inset:0;background:radial-gradient(ellipse at 40% 30%,transparent 40%,rgba(5,14,24,.6) 100%)}
 /* marcas DCT e DSG em todos os slides */
 #marcas{position:absolute;right:72px;top:54px;display:flex;gap:18px;z-index:20;transition:opacity .8s}
