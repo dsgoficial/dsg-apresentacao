@@ -1,4 +1,4 @@
-# DSG: mapear, analisar, disseminar
+# DSG: mapear, analisar, entregar
 
 Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geográfico entrega e como isso vira poder de combate. São 28 slides em uma página estática com fotos e vídeos curtos dos produtos.
 
