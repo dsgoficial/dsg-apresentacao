@@ -1,10 +1,10 @@
 # DSG: mapear, analisar, entregar
 
-Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geográfico entrega e como isso vira poder de combate. São 29 slides em uma página estática com fotos e vídeos curtos dos produtos.
+Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geográfico entrega e como isso vira poder de combate. São 28 slides em uma página estática com fotos e vídeos curtos dos produtos.
 
 **No ar:** https://dsgoficial.github.io/dsg-apresentacao/
 
-Os slides 25 e 26 apresentam modelos 3D, fotografias 360°, cartas topográficas e cartas ortoimagem das oito sedes da Copa. O slide 27 usa dados do 1º CGEO e valores simulados do 2º ao 5º CGEO. Os totais nacionais são ilustrativos.
+Os slides 23 e 24 apresentam impressões e produção cartográfica, respectivamente. Os números do 1º CGEO vêm do SAP e do plano de trabalho. Os valores dos demais centros são simulados. O slide 25 mostra as oito sedes da Copa e o 26 reúne quatro produtos do Beira-Rio.
 
 ## Como apresentar
 
