@@ -4,7 +4,7 @@ Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geogr�
 
 **No ar:** https://dsgoficial.github.io/dsg-apresentacao/
 
-Os slides 23 e 24 apresentam impressões e produção cartográfica, respectivamente. Os números do 1º CGEO vêm do SAP e do plano de trabalho. Os valores dos demais centros são simulados. O slide 25 mostra as oito sedes da Copa e o 26 reúne quatro produtos do Beira-Rio.
+Os slides 23 e 24 mostram totais simulados para a DSG. O mapa de entregas localiza apenas as 75 organizações com registros georreferenciados disponíveis. A comparação usa a [área de Portugal segundo a ONU](https://data.un.org/legacy/en/iso/pt.html), incluindo Açores e Madeira. Os contornos de Portugal vêm do [Natural Earth, escala 1:50 milhões](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/). O slide 25 mostra as oito sedes da Copa e o 26 reúne quatro produtos do Beira-Rio.
 
 ## Como apresentar
 
