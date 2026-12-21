@@ -1,10 +1,10 @@
 # DSG: mapear, analisar, entregar
 
-Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geográfico entrega e como isso vira poder de combate. São 28 slides em uma página estática com fotos e vídeos curtos dos produtos.
+Apresentação de cerca de 10 minutos sobre o que a Diretoria de Serviço Geográfico entrega e como isso vira poder de combate. São 37 slides em uma página estática com fotos e vídeos curtos dos produtos.
 
 **No ar:** https://dsgoficial.github.io/dsg-apresentacao/
 
-Os slides 23 e 24 mostram totais simulados para a DSG. O mapa de entregas localiza apenas as 75 organizações com registros georreferenciados disponíveis. A comparação usa a [área de Portugal segundo a ONU](https://data.un.org/legacy/en/iso/pt.html), incluindo Açores e Madeira. Os contornos de Portugal vêm do [Natural Earth, escala 1:50 milhões](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/). O slide 25 mostra as oito sedes da Copa e o 26 reúne quatro produtos do Beira-Rio.
+Os slides 23 e 24 mostram o trabalho do 1º CGEO em 2026: quem recebeu cartas impressas e a área prevista, comparada à da Estônia. O slide 25 mostra as oito sedes da Copa e o 26 reúne quatro produtos do Beira-Rio. Os slides 27 a 35 mostram as metas de 2027 pelo apoio, com a visão nacional e um slide por comando militar de área. As áreas dos países são da [ONU](https://data.un.org/) e os contornos, do [Natural Earth, escala 1:50 milhões](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/). Os distintivos dos comandos vêm do [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Brazilian_Army_Military_Command_Unit_Insignia), em domínio público.
 
 ## Como apresentar
 
